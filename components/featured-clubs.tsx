@@ -3,64 +3,17 @@ import { Trophy, TrendingUp, Users, Leaf } from "lucide-react"
 
 const clubs = [
   {
-    name: "Westside Robotics League",
-    school: "Westside High School",
+    name: "WOSS Computer Science Club",
+    school: "White Oaks Secondary School",
     image: "/images/club-robotics.jpg",
     icon: Trophy,
-    tagline: "Regional Champions, 2024",
+    tagline: "WOSS Triolympiad Hackathon",
     description:
-      "From a 12-person after-school group to a nationally ranked robotics team. ClubLaunch helped them secure $18,000 in sponsorships to attend the FIRST Robotics World Championship.",
+      "From a small club with of a few members, the WOSS Computer Science club has grown to be able to host their first Triolympiad Hackathon with over 80 attendees, this was possible with the generous backing of our sponsors, whose commitment to developing the community helped turn a small gathering of enthusiasts into a thriving pillar of the WOSS STEM community.",
     achievements: [
-      "1st Place, Regional Robotics Championship",
-      "Secured 3 corporate sponsors",
-      "Grew from 12 to 45 members",
+      "80+ attendees",
+      "3 Events: WOSS Hackathon, WOSS Physics Contest, WOSS Math Contest",
     ],
-    highlight: "$18K+ raised",
-  },
-  {
-    name: "Lincoln Debate Society",
-    school: "Lincoln Preparatory Academy",
-    image: "/images/club-debate.jpg",
-    icon: TrendingUp,
-    tagline: "State Finalists, 3 Years Running",
-    description:
-      "Sponsorship funding allowed them to travel to 8 tournaments this year, including nationals. Their membership has tripled since partnering with ClubLaunch.",
-    achievements: [
-      "State finals 3 consecutive years",
-      "8 tournaments attended this season",
-      "Membership tripled in 2 years",
-    ],
-    highlight: "8 tournaments funded",
-  },
-  {
-    name: "Green Future Initiative",
-    school: "Maplewood Community School",
-    image: "/images/club-environmental.jpg",
-    icon: Leaf,
-    tagline: "500+ Trees Planted This Year",
-    description:
-      "What started as a small recycling club became a school-wide sustainability movement. ClubLaunch connected them with eco-conscious brands for ongoing support.",
-    achievements: [
-      "500+ trees planted campus-wide",
-      "Partnered with 2 eco-brands",
-      "School-wide composting program launched",
-    ],
-    highlight: "2 ongoing partnerships",
-  },
-  {
-    name: "Girls in STEM Collective",
-    school: "Riverside Academy",
-    image: "/images/club-stem.jpg",
-    icon: Users,
-    tagline: "Bridging the Gap in STEM",
-    description:
-      "Dedicated to making STEM accessible and exciting for young women. With sponsor support, they now host monthly workshops, hackathons, and a summer coding camp.",
-    achievements: [
-      "Monthly workshops with 60+ attendees",
-      "Annual hackathon with 120 participants",
-      "Summer coding camp for middle schoolers",
-    ],
-    highlight: "200+ students reached",
   },
 ]
 
@@ -103,12 +56,7 @@ export function FeaturedClubs() {
                       fill
                       className="object-cover transition-transform duration-500 group-hover:scale-105"
                     />
-                    {/* Highlight badge */}
-                    <div className="absolute bottom-4 left-4 rounded-full bg-foreground/90 px-4 py-1.5">
-                      <span className="text-sm font-semibold text-background">
-                        {club.highlight}
-                      </span>
-                    </div>
+
                   </div>
 
                   {/* Content */}
