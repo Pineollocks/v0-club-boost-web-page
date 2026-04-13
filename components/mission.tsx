@@ -35,7 +35,7 @@ export function Mission() {
           </h2>
           <p className="mt-4 text-lg leading-relaxed text-muted-foreground text-pretty">
             School clubs are full of passion but often lack the resources to
-            market themselves and secure funding. We change that -- for free.
+            market themselves and secure funding. We change that...for free!
           </p>
         </div>
 

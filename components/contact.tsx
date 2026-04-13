@@ -8,10 +8,43 @@ import { Textarea } from "@/components/ui/textarea"
 
 export function Contact() {
   const [submitted, setSubmitted] = useState(false)
+  const [isSubmitting, setIsSubmitting] = useState(false)
+  const [error, setError] = useState<string | null>(null)
 
-  function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
+  async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault()
-    setSubmitted(true)
+    setIsSubmitting(true)
+    setError(null)
+
+    const formData = new FormData(e.currentTarget)
+    const data = {
+      name: formData.get("name"),
+      email: formData.get("email"),
+      subject: formData.get("subject"),
+      message: formData.get("message"),
+    }
+
+    try {
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(data),
+      })
+
+      const result = await response.json()
+
+      if (!response.ok) {
+        throw new Error(result.error || "Failed to send message")
+      }
+
+      setSubmitted(true)
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "Something went wrong. Please try again.")
+    } finally {
+      setIsSubmitting(false)
+    }
   }
 
   return (
@@ -46,11 +79,11 @@ export function Contact() {
             <div className="flex flex-col gap-4">
               <div className="flex items-center gap-3 text-muted-foreground">
                 <Mail className="size-5 shrink-0" />
-                <span>hello@clublaunch.org</span>
+                <span>ClubLaunchOntario@gmail.com</span>
               </div>
               <div className="flex items-center gap-3 text-muted-foreground">
                 <MapPin className="size-5 shrink-0" />
-                <span>Remote - Nationwide</span>
+                <span>Remote - Ontario Wide</span>
               </div>
             </div>
           </div>
@@ -137,8 +170,13 @@ export function Contact() {
                     className="min-h-32 rounded-lg"
                   />
                 </div>
-                <Button type="submit" size="lg" className="rounded-full">
-                  Send Message
+                {error && (
+                  <div className="text-sm font-medium text-destructive">
+                    {error}
+                  </div>
+                )}
+                <Button type="submit" size="lg" className="rounded-full" disabled={isSubmitting}>
+                  {isSubmitting ? "Sending..." : "Send Message"}
                 </Button>
               </form>
             )}

@@ -8,9 +8,9 @@ export function Footer() {
           <Image
             src="/images/club-launch-logo.png"
             alt="ClubLaunch"
-            width={120}
-            height={28}
-            className="h-7 w-auto dark:invert"
+            width={800}
+            height={180}
+            className="h-[180px] w-auto mix-blend-darken dark:brightness-0 dark:invert"
           />
         </a>
         <p className="text-sm text-muted-foreground">

@@ -1,10 +1,10 @@
 const partners = [
-  { name: "Acme Corp" },
-  { name: "Globex" },
-  { name: "Initech" },
-  { name: "Hooli" },
-  { name: "Stark Industries" },
-  { name: "Wayne Enterprises" },
+  { name: "Your Company Here" },
+  { name: "Your Company Here" },
+  { name: "Your Buisness Here" },
+  { name: "Your Brand Here" },
+
+
 ]
 
 export function Partners() {
@@ -30,7 +30,7 @@ export function Partners() {
           {/* Gradient masks for smooth fade effect */}
           <div className="absolute left-0 top-0 bottom-0 w-24 bg-gradient-to-r from-secondary/50 to-transparent z-10 pointer-events-none" />
           <div className="absolute right-0 top-0 bottom-0 w-24 bg-gradient-to-l from-secondary/50 to-transparent z-10 pointer-events-none" />
-          
+
           {/* Scrolling container */}
           <div className="flex overflow-hidden">
             <div className="flex animate-scroll gap-8">

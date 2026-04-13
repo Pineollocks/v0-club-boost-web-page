@@ -3,13 +3,13 @@ import Image from "next/image"
 const founders = [
   {
     name: "Alex Rivera",
-    role: "Co-Founder & CEO",
+    role: "Co-Founder & President ",
     image: "/images/founder-1.jpg",
     bio: "A former club president who experienced firsthand the challenge of securing sponsorships. Alex started ClubLaunch to ensure no student club goes without the resources they need to succeed.",
   },
   {
-    name: "Jordan Chen",
-    role: "Co-Founder & COO",
+    name: "Sam Wang",
+    role: "Co-Founder & Vice President",
     image: "/images/founder-2.jpg",
     bio: "With a background in marketing and a passion for education, Jordan brings strategic partnerships to life. Their goal is to make every club feel like they have a Fortune 500 marketing team behind them.",
   },
