@@ -6,11 +6,11 @@ import { Menu, X } from "lucide-react"
 import { Button } from "@/components/ui/button"
 
 const navLinks = [
-  { label: "Mission", href: "#mission" },
-  { label: "Clubs", href: "#clubs" },
-  { label: "Partners", href: "#partners" },
-  { label: "Founders", href: "#founders" },
-  { label: "Contact", href: "#contact" },
+  { label: "Mission", href: "/#mission" },
+  { label: "Clubs", href: "/#clubs" },
+  { label: "Partners", href: "/#partners" },
+  { label: "Founders", href: "/#founders" },
+  { label: "Fundraising", href: "/fundraising" },
 ]
 
 export function Navbar() {
@@ -19,7 +19,7 @@ export function Navbar() {
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border">
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
-        <a href="#" className="flex items-center">
+        <a href="/" className="flex items-center">
           <Image
             src="/images/club-launch-logo.png"
             alt="ClubLaunch"

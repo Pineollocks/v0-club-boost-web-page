@@ -2,16 +2,17 @@ import Image from "next/image"
 
 const founders = [
   {
-    name: "Alex Rivera",
-    role: "Co-Founder & President ",
+    name: "Eathan Teng",
+    role: "Co-Founder & President",
     image: "/images/founder-1.jpg",
-    bio: "A former club president who experienced firsthand the challenge of securing sponsorships. Alex started ClubLaunch to ensure no student club goes without the resources they need to succeed.",
+    imageClassName: "object-[center_calc(50%-50px)]",
+    bio: "As a Member of many clubs at WOSS, I have experienced firsthand the challenges of securing sponsorships and funding. We started ClubLaunch to ensure no student club goes without the resources they need to succeed.",
   },
   {
     name: "Sam Wang",
     role: "Co-Founder & Vice President",
     image: "/images/founder-2.jpg",
-    bio: "With a background in marketing and a passion for education, Jordan brings strategic partnerships to life. Their goal is to make every club feel like they have a Fortune 500 marketing team behind them.",
+    bio: "With a background in marketing and a passion for education, Sam brings strategic partnerships to life.",
   },
 ]
 
@@ -45,7 +46,7 @@ export function Founders() {
                   src={founder.image}
                   alt={`Portrait of ${founder.name}`}
                   fill
-                  className="object-cover transition-transform duration-500 group-hover:scale-105"
+                  className={`object-cover transition-transform duration-500 group-hover:scale-105 ${founder.imageClassName || ""}`}
                 />
               </div>
               <div className="p-8">
