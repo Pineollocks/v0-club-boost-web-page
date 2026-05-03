@@ -12,7 +12,7 @@ const founders = [
     name: "Sam Wang",
     role: "Co-Founder & Vice President",
     image: "/images/founder-2.jpg",
-    bio: "With a background in marketing and a passion for education, Sam brings strategic partnerships to life.",
+    bio: "With a deep rooted background in marketing and experience working with businesses, Sam brings strategic partnerships to life. Having just recently won third place at the 2026 DECA International Careers Development Conference, Sam knows how to turn ideas into reality.",
   },
 ]
 
