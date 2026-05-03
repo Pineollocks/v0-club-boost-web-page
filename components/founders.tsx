@@ -3,14 +3,14 @@ import Image from "next/image"
 const founders = [
   {
     name: "Eathan Teng",
-    role: "Co-Founder & President",
+    role: "Co-Founder & Outreach Lead",
     image: "/images/founder-1.jpg",
     imageClassName: "object-[center_calc(50%-50px)]",
     bio: "As a Member of many clubs at WOSS, I have experienced firsthand the challenges of securing sponsorships and funding. We started ClubLaunch to ensure no student club goes without the resources they need to succeed.",
   },
   {
     name: "Sam Wang",
-    role: "Co-Founder & Vice President",
+    role: "Co-Founder & Marketing Lead",
     image: "/images/founder-2.jpg",
     bio: "With a deep rooted background in marketing and experience working with businesses, Sam brings strategic partnerships to life. Having just recently won third place at the 2026 DECA International Careers Development Conference, Sam knows how to turn ideas into reality.",
   },
